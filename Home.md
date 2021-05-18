@@ -7,3 +7,7 @@ git tag X.Y.Z # add the -a flag if you want to add a description to the tag
 git push --follow-tags
 elm publish
 ```
+
+## Example GitHub action workflow
+
+https://github.com/elm-tooling/elm-tooling-cli/blob/main/.github/workflows/test.yml
